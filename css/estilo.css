@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+@font-face {
+    font-family: "dcprofe";
+    src: url("../fonts/BERNHC.TTF") format("truetype");
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: antiquewhite;
+    background-image: url(../img/faris-mohammed-1604392-unsplash-scaled.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-size: cover;
+}
+.todo{
+    background-color: white;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header{
+    background-color: lightsalmon !important;
+    background: #fff4d8 url(../img/1600w-rxcvtLtKSx8.webp) no-repeat center !important;
+    background-size: contain !important;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    column-gap: 30px;
+}
+.mainmenu{
+    background-color: brown;
+    padding: 20px;
+    -webkit-box-shadow: 0 0 15px 0 #000;
+box-shadow: 0 0 15px 0 #000;
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#f85032+0,f6290c+36,f16f5c+50,f02f17+71,e73827+100 */
+background: linear-gradient(to bottom,  rgba(248,80,50,1) 0%,rgba(246,41,12,1) 36%,rgba(241,111,92,1) 50%,rgba(240,47,23,1) 71%,rgba(231,56,39,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+
+}
+.mainmenu ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+.mainmenu ul li{
+    padding: 10px;
+}
+.mainmenu a:link, .mainmenu a:visited{
+    text-decoration: none;
+    font-family: arial;
+    color: white;
+    transition: all 500ms ease;
+}
+
+.mainmenu a:hover{
+    background-color: white;
+    color: brown;
+    transition: all 500ms ease;
+}
+.mainmenu a:active{
+    background-color: black;
+    color: white;
+}
+h1{
+    color: brown;
+    text-align: center;
+    /*font-family: 'Courier New', Courier, monospace;
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Times New Roman', Times, serif;*/
+    font-family: "dcprofe";
+}
+p{
+    font-family: "Henny Penny", serif;
+
+    color: grey;
+    font-size: 17px;
+    background-color: aqua;
+    /* Margen Interno 
+    padding-top: 70px;
+    padding-right: 50px;
+    padding-bottom: 70px;
+    padding-left: 50px;
+    padding: 70px 50px 70px 50px;
+    padding: 70px 50px;*/
+    padding: 20px;
+    /*Margen externo
+    margin-top: 100px;
+    margin-right: 70px;
+    margin-bottom: 100px;
+    margin-left: 70px; 
+    margin: 100px 70px 100px 70px;
+    margin: 100px 70px;*/
+    margin: 30px;
+    /*borde*/
+    border-top: violet 8px solid;
+    border-right: orange 5px dotted;
+    border-bottom: 7px green double;
+    border-left: blueviolet 9px dashed;
+    column-count: 2;
+
+}
+#logo{
+    background-color: brown;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    color: white;
+    font-size: 70px;
+    font-family: tahoma;
+    line-height: 150px;
+    border-radius: 50px 50px 0 50px;
+    font-weight: bold;
+    -webkit-box-shadow: 0 0 15px 0 #000;
+box-shadow: 0 0 15px 0 #000;
+outline: 5px double #FFFFFF;
+outline-offset: -10px;
+   -moz-transform: translateY(50px);
+-webkit-transform: translateY(50px);
+     -o-transform: translateY(50px);
+    -ms-transform: translateY(50px);
+        transform: translateY(50px);
+
+        transition: all 500ms ease;
+}
+#logo:hover{
+    cursor: pointer;
+    transform: scale(1.1) rotate(15deg);
+    transition: all 1s ease;
+    background-color: #000;
+    color: yellow;
+    border-radius: 0 50px 50px 50px;
+    outline-offset: -0px;
+}
+.destacado{
+    font-style: italic;
+    font-size: 14px;
+    margin-right: 40px;
+    width: 80%;
+    color: brown;
+    text-align: right;
+}
+section h1{
+    color: black;
+}
+
+article h1{
+    background-color: brown;
+    color: white;
+    text-transform: uppercase;
+    padding: 20px;
+    border: solid black 4px;
+    text-shadow: 0 0 5px #000000;
+}
+
+/*************************/
+main{
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2%;
+    row-gap: 20px;
+}
+main h1{
+    width: 100%;
+    padding: 30px;
+}
+article{
+    min-height: 300px;
+    background-color: #fff4d8;
+    width: 49%;
+    text-align: center;
+}
+.full{
+    width: 100%;
+}
+/********************************/
+.carousel {
+    position: relative;
+    width: 80%;
+    max-width: 600px;
+    overflow: hidden;
+    border: 5px solid #fff;
+    border-radius: 10px;
+  }
+  
+  .carousel-images {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .carousel-images img {
+    width: 100%;
+    flex-shrink: 0;
+  }
+  
+  .prev,
+  .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.7);
+    border: none;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    z-index: 10;
+    user-select: none;
+  }
+  
+  .prev {
+    left: 10px;
+  }
+  
+  .next {
+    right: 10px;
+  }
